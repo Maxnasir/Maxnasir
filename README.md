@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Maxnasir
-- 👀 I’m interested in DAX and Programming such as Python, SQL.
-- 🌱 I’m currently learning DAX in POWER BI and Python
+- 🌱 I’m currently learning AI
 - 💞️ I’m looking to collaborate on Learning and sharenig skills
 - 📫 How to reach me my discord = Maxnasir#8277
 
